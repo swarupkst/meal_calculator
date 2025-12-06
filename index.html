@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cost Calculatior</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+
+</head>
+<body>
+
+      <h1>Monthly Cost Calculator</h1>
+
+    <div class="cost1">
+
+        
+        <h2>Monthly market cost </h2>
+
+    <label>Shuvo:</label>
+    <input type="number" id="per1"> <br><br>
+
+    <label>Swarup: </label>
+    <input type="number" id="per2"><br><br>
+
+    <label>Rupom: </label>
+    <input type="number" id="per3"><br>
+
+
+     <h3>Total Market Cost <span id="result">0</span></h3> <br>
+     
+
+
+    
+
+        <h2>Meals Count</h2>
+
+    <label>Shuvo:</label>
+    <input type="number" id="meal1"> <br><br>
+
+    <label>Swarup: </label>
+    <input type="number" id="meal2"><br><br>
+
+    <label>Rupom: </label>
+    <input type="number" id="meal3"><br>
+
+
+     <h3>Total Meal: <span id="total">0</span></h3>
+     <h3>Meal Rate: <span id="meal_rate">0</span></h3> <br>
+
+    
+        <h2>Gas,Dust, Electricity Bills</h2>
+
+        <label>Shuvo</label>
+        <input type="number" id="bill1"><br><br>
+
+        <label>Swarup</label>
+        <input type="number" id="bill2"><br><br>
+
+        <label>Rupom</label>
+        <input type="number" id="bill3"><br><br>
+
+        
+
+        <h3>Shuvo: <span id="shuvo_cost">0</span></h3>
+         <h3>swarup: <span id="swarup_cost">0</span></h3>
+         <h3>rupom: <span id="rupom_cost">0</span></h3>
+
+         <button onclick="calculate3()">Calculate Cost</button>
+
+         <button onclick="downloadExcel()">Download Excel</button>
+
+
+         
+
+
+    </div>
+
+    
+    </body>
+
+<script src="script.js"></script>
+</body>
+</html>

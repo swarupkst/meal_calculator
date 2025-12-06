@@ -1,0 +1,16 @@
+div{
+    align-items: center;
+    background-color: azure;
+    margin: 60px;
+    padding: 10px;
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
+
+button{
+    height: 20px;
+    width: 30x;
+    color: #000;
+}
